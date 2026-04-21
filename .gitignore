@@ -1,0 +1,10 @@
+docs/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+chroma_data/
+node_modules/
+dist/
+*.db
